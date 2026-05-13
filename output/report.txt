@@ -1,0 +1,32 @@
+REAL-WORLD FINANCE DATA PROJECT REPORT
+=====================================
+
+Dataset Shape: (11, 9)
+
+Key Analysis Performed:
+- Closing Price Trend Analysis
+- Moving Average Analysis (5-day, 10-day)
+- Daily Returns Calculation
+- Correlation Analysis
+
+Prediction Model:
+Model Used: Linear Regression
+Target Variable: Close Price
+Features Used: Open, High, Low, Volume
+
+Model Evaluation Metrics:
+MAE: 0.44
+MSE: 0.26
+RMSE: 0.51
+R2 Score: 1.00
+
+Output Visualizations Generated:
+- closing_price_trend.png
+- moving_average.png
+- daily_returns.png
+- correlation_heatmap.png
+- prediction_plot.png
+
+Conclusion:
+The stock price trend shows steady growth. Moving averages indicate overall upward momentum.
+The prediction model achieved good performance, demonstrating the relationship between market variables.
